@@ -1,0 +1,155 @@
+
+/* ==============================
+   TABLET
+================================= */
+
+@media (max-width: 900px) {
+
+    :root {
+        --page-padding: 5%;
+        --section-spacing: 80px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding-block: 70px;
+        min-height: auto;
+    }
+
+    .hero-content {
+        max-width: 700px;
+    }
+
+    .hero-visual {
+        max-width: 600px;
+    }
+
+    .learning-stages {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stage:nth-child(2) {
+        border-right: none;
+    }
+
+    .stage:nth-child(3),
+    .stage:nth-child(4) {
+        border-top: 1px solid rgba(37, 37, 37, 0.15);
+    }
+
+    .stage:nth-child(3) {
+        padding-left: 0;
+    }
+
+}
+
+/* ==============================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+    :root {
+        --page-padding: 6%;
+        --section-spacing: 65px;
+    }
+
+    header {
+        padding-block: 18px;
+    }
+
+    .site-header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 1.45rem;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .main-nav a {
+        font-size: 0.8rem;
+    }
+
+    .header-cta {
+        padding: 9px 13px;
+        font-size: 0.78rem;
+    }
+
+    .hero {
+        padding-block: 55px;
+        gap: 45px;
+    }
+
+    .hero-label {
+        font-size: 0.68rem;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-actions {
+        flex-wrap: wrap;
+    }
+
+    .primary-button,
+    .secondary-button {
+        padding: 12px 17px;
+        font-size: 0.82rem;
+    }
+
+    .code-content {
+        padding: 22px 16px;
+    }
+
+    .code-content pre {
+        font-size: 0.78rem;
+    }
+
+    .learning-stages {
+        grid-template-columns: 1fr;
+    }
+
+    .stage,
+    .stage:not(:first-child),
+    .stage:nth-child(3) {
+        padding: 24px 0;
+        border-right: none;
+        border-bottom: 1px solid rgba(37, 37, 37, 0.15);
+    }
+
+    .stage:last-child {
+        border-bottom: none;
+    }
+
+    .stage-number {
+        margin-bottom: 15px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .closing-section {
+        padding: 45px 7%;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+
+}
