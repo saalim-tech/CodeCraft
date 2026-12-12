@@ -221,3 +221,64 @@
     text-align: left;
 }
 }
+/* Lesson Page — Tablet */
+@media (max-width: 900px) {
+    .lesson-page {
+        padding-top: 65px;
+        padding-bottom: 90px;
+    }
+
+    .lesson-content {
+        margin-top: 75px;
+        padding-top: 40px;
+    }
+}
+
+/* Lesson Page — Mobile */
+@media (max-width: 600px) {
+    .lesson-page {
+        padding: 45px 5% 70px;
+    }
+
+    .back-link {
+        margin-bottom: 40px;
+    }
+
+    .lesson-header h1 {
+        font-size: clamp(2.5rem, 11vw, 3.5rem);
+    }
+
+    .lesson-description {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .lesson-content {
+        margin-top: 60px;
+        padding-top: 30px;
+    }
+
+    .lesson-section-heading {
+        margin-bottom: 25px;
+    }
+
+    .lesson-text > p {
+        font-size: 0.98rem;
+        line-height: 1.8;
+    }
+
+    .lesson-code pre,
+    .lesson-output pre {
+        padding: 18px 15px;
+        font-size: 0.82rem;
+    }
+
+    .lesson-note {
+        padding: 22px 18px;
+    }
+
+    .lesson-complete .primary-button {
+        width: 100%;
+        text-align: center;
+    }
+}
