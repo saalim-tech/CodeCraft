@@ -41,7 +41,27 @@
     .stage:nth-child(3) {
         padding-left: 0;
     }
+    /* Learn Page — Tablet */
 
+.learn-intro {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding-top: 80px;
+    padding-bottom: 60px;
+}
+
+.learn-intro-content {
+    max-width: 700px;
+}
+
+.learn-intro-side {
+    max-width: 600px;
+}
+
+.learning-journey {
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
 }
 
 /* ==============================
@@ -151,5 +171,53 @@
     .footer-links {
         gap: 18px;
     }
+    /* Learn Page — Mobile */
 
+.learn-intro {
+    gap: 35px;
+    padding-top: 65px;
+    padding-bottom: 45px;
+}
+
+.learn-intro-content h1 {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+}
+
+.learn-intro-side {
+    padding: 26px;
+}
+
+.learning-journey {
+    padding-top: 45px;
+    padding-bottom: 65px;
+}
+
+.journey-heading {
+    margin-bottom: 40px;
+}
+
+.journey-project {
+    padding: 26px;
+}
+
+.journey-progress {
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.journey-stage {
+    grid-template-columns: 42px 1fr;
+    gap: 12px;
+    padding: 24px 8px;
+}
+
+.journey-stage:hover {
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.stage-topic {
+    grid-column: 2;
+    text-align: left;
+}
 }

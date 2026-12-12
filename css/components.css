@@ -226,3 +226,348 @@ footer {
     border-top: 1px solid rgba(37, 37, 37, 0.1);
     font-size: 0.8rem;
 }
+/* Learn Page — Introduction */
+
+.learn-intro {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 70px;
+
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 110px var(--page-padding);
+}
+
+.learn-intro-content {
+    max-width: 650px;
+}
+
+.learn-intro-content h1 {
+    margin: 22px 0;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    line-height: 1.08;
+}
+
+.learn-intro-content h1 span {
+    color: var(--color-accent);
+}
+
+.learn-description {
+    max-width: 520px;
+    color: var(--color-muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.learn-intro-side {
+    padding: 38px;
+    background: var(--color-surface);
+    border: 1px solid rgba(37, 37, 37, 0.08);
+    border-radius: var(--radius-medium);
+    box-shadow: var(--shadow-soft);
+}
+
+.learn-intro-side h2 {
+    margin: 20px 0 12px;
+}
+
+.learn-intro-side p {
+    color: var(--color-muted);
+    line-height: 1.7;
+}
+
+.learn-intro-side span {
+    display: block;
+    margin-top: 35px;
+    color: var(--color-accent);
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+}
+/* Learn Page — Learning Journey */
+
+.learning-journey {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 80px var(--page-padding) 120px;
+}
+
+.journey-heading {
+    max-width: 650px;
+    margin-bottom: 65px;
+}
+
+.journey-heading h2 {
+    margin: 20px 0;
+    font-size: clamp(2.3rem, 4vw, 3.5rem);
+    line-height: 1.15;
+}
+
+.journey-heading h2 span {
+    color: var(--color-accent);
+}
+
+.journey-heading > p:last-child {
+    max-width: 500px;
+    color: var(--color-muted);
+    line-height: 1.8;
+}
+
+.journey-project {
+    padding: 40px;
+    background: var(--color-text);
+    color: var(--color-surface);
+    border-radius: var(--radius-medium);
+    box-shadow: var(--shadow-soft);
+}
+
+.journey-project-info > span,
+.journey-progress span {
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    color: #D6A17B;
+}
+
+.journey-project-info h3 {
+    margin: 18px 0 10px;
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+.journey-project-info p {
+    color: #C4C1BA;
+    line-height: 1.7;
+}
+
+.journey-progress {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 45px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+/* Learning Journey — Stages */
+
+.journey-stages {
+    margin-top: 55px;
+    border-top: 1px solid rgba(37, 37, 37, 0.22);
+}
+
+.journey-stage {
+    display: grid;
+    grid-template-columns: 70px 1fr auto;
+    align-items: center;
+    gap: 25px;
+
+    padding: 30px 15px;
+    border-bottom: 1px solid rgba(37, 37, 37, 0.22);
+
+    transition: background 0.25s ease, padding 0.25s ease;
+}
+
+.journey-stage:hover {
+    background: var(--color-accent-soft);
+    padding-left: 25px;
+    padding-right: 25px;
+    border-radius: var(--radius-small);
+}
+
+.journey-stage:hover h3 {
+    color: var(--color-text);
+}
+
+.journey-stage:hover p {
+    color: #55514B;
+}
+
+.journey-stage:hover .stage-topic {
+    color: var(--color-accent);
+}
+
+.stage-number {
+    font-size: 1.5rem;
+    color: var(--color-accent);
+    font-weight: 500;
+}
+
+.journey-stage h3 {
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+}
+
+.journey-stage p {
+    color: var(--color-muted);
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.stage-topic {
+    color: var(--color-muted);
+    font-size: 0.7rem;
+    letter-spacing: 1.3px;
+    text-align: right;
+}
+.learn-intro-content .primary-button {
+    display: inline-block;
+    margin-top: 24px;
+}
+/* Lesson Page — Introduction */
+
+.lesson-page {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 90px var(--page-padding) 120px;
+}
+
+.lesson-header {
+    max-width: 760px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 55px;
+    color: var(--color-muted);
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.back-link:hover {
+    color: var(--color-accent);
+}
+
+.lesson-header h1 {
+    margin: 22px 0;
+    font-size: clamp(3rem, 6vw, 5rem);
+    line-height: 1.05;
+}
+
+.lesson-description {
+    max-width: 600px;
+    color: var(--color-muted);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+/* Lesson Content */
+
+.lesson-content {
+    max-width: 850px;
+    margin-top: 100px;
+    padding-top: 55px;
+    border-top: 1px solid rgba(37, 37, 37, 0.15);
+}
+
+.lesson-section-heading {
+    margin-bottom: 35px;
+}
+
+.lesson-number {
+    color: var(--color-accent);
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+}
+
+.lesson-section-heading h2 {
+    margin-top: 18px;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+}
+
+.lesson-text {
+    max-width: 700px;
+}
+
+.lesson-text > p {
+    margin-bottom: 20px;
+    color: var(--color-muted);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.lesson-note {
+    margin-top: 40px;
+    padding: 28px;
+    background: var(--color-accent-soft);
+    border-left: 3px solid var(--color-accent);
+}
+
+.lesson-note span {
+    color: var(--color-accent);
+    font-size: 0.72rem;
+    letter-spacing: 1.4px;
+}
+
+.lesson-note p {
+    margin-top: 12px;
+    color: var(--color-text);
+    line-height: 1.8;
+}
+/* Lesson Code Blocks */
+
+.lesson-code,
+.lesson-output {
+    margin: 30px 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.lesson-code {
+    background: #252525;
+    color: #FFFEFA;
+}
+
+.lesson-output {
+    background: #E9DED2;
+    color: #252525;
+}
+
+.code-label {
+    display: block;
+    padding: 14px 20px;
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.lesson-code pre,
+.lesson-output pre {
+    padding: 22px 20px;
+    overflow-x: auto;
+    font-family: monospace;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+/* Inline Code */
+.lesson-text p code {
+    padding: 2px 6px;
+    background: var(--color-accent-soft);
+    border-radius: 4px;
+    color: var(--color-text);
+    font-size: 0.9em;
+}
+
+/* Code inside dark code blocks */
+.lesson-code pre code {
+    padding: 0;
+    background: transparent;
+    color: #F3F0E8;
+    border-radius: 0;
+    font-size: inherit;
+}
+/* Lesson Recap */
+
+.lesson-recap-list {
+    margin: 25px 0 35px;
+    padding-left: 22px;
+}
+
+.lesson-recap-list li {
+    margin-bottom: 16px;
+    padding-left: 8px;
+    color: var(--color-muted);
+    line-height: 1.7;
+}
+
+.lesson-complete .primary-button {
+    display: inline-block;
+    margin-top: 15px;
+}

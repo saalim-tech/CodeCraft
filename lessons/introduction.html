@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn Python fundamentals and build your first project with CodeCraft.">
+
+    <title>Introduction to Python — CodeCraft</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="site-header">
+
+            <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="../pages/learn.html">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </nav>
+
+            <a href="../pages/learn.html" class="header-cta">Learning Path</a>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="lesson-page">
+
+            <div class="lesson-header">
+
+                <a href="../pages/learn.html" class="back-link">
+                    ← Back to learning path
+                </a>
+
+                <p class="section-label">STAGE 01 — PYTHON BASICS</p>
+
+                <h1>Meet Python.</h1>
+
+                <p class="lesson-description">
+                    Before we build anything, let's understand the language
+                    we'll use to bring our first project to life.
+                </p>
+
+            </div>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">01 / UNDERSTANDING PYTHON</span>
+                    <h2>So, what exactly is Python?</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Python is a programming language that allows us to
+                        communicate instructions to a computer.
+                    </p>
+
+                    <p>
+                        We write instructions using Python syntax, and the
+                        computer follows those instructions to perform tasks.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>THINK ABOUT IT</span>
+                        <p>
+                            Imagine telling a computer to welcome a student,
+                            ask for their name, and store their information.
+                            Python helps us turn those instructions into a program.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">02 / YOUR FIRST INSTRUCTION</span>
+                    <h2>Give Python something to say.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        Every program starts with instructions. In Python,
+                        we can use <code>print()</code> to display something
+                        on the screen.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>print("Welcome to CodeCraft!")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Welcome to CodeCraft!</pre>
+                    </div>
+
+                    <p>
+                        Python reads the instruction and displays the text
+                        written inside the parentheses.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Change the message inside <code>print()</code>.
+                            What happens when you use your own welcome message?
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section class="lesson-content">
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">03 / INTERACT WITH PYTHON</span>
+                    <h2>Let the user respond.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        So far, we've made Python display messages.
+                        But what if we want the user to give us information?
+                    </p>
+
+                    <p>
+                        That's where <code>input()</code> comes in.
+                        It pauses the program and waits for the user to type something.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_name = input("Enter your name: ")
+print("Welcome,", student_name)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">EXAMPLE OUTPUT</span>
+                        <pre>Enter your name: Alex
+Welcome, Alex</pre>
+                    </div>
+
+                    <p>
+                        Here, <code>input()</code> collects the name,
+                        and <code>student_name</code> stores it so Python
+                        can use it in the next instruction.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Change the question to "Enter your favourite subject:"
+                            and update the welcome message to display that answer.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section class="lesson-content">
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">04 / PROJECT CHECKPOINT</span>
+                    <h2>Your first program.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        You've learned how to display messages and collect
+                        information. Let's bring both ideas together.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">STUDENT MANAGEMENT SYSTEM</span>
+                        <pre><code>print("Student Management System")
+
+student_name = input("Enter student name: ")
+
+print("Student registered:", student_name)</code></pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>WHAT YOU BUILT</span>
+                        <p>
+                            Your program now introduces itself, asks for a
+                            student's name, and displays the information entered.
+                            This is the first step of your project.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section class="lesson-content lesson-complete">
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">05 / LESSON RECAP</span>
+                    <h2>You've taken your first step.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        Let's remember what we learned in this lesson:
+                    </p>
+
+                    <ul class="lesson-recap-list">
+                        <li><code>print()</code> displays information on the screen.</li>
+                        <li><code>input()</code> collects information from the user.</li>
+                        <li>Variables can store information for later use.</li>
+                    </ul>
+
+                    <p>
+                        In the next lesson, we'll understand variables properly
+                        and learn how Python stores different kinds of information.
+                    </p>
+
+                    <a href="variables.html" class="primary-button">
+                        Next: Understanding Variables →
+                    </a>
+                </div>
+            </section>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
