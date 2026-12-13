@@ -107,7 +107,7 @@
 }
 
 .section-label {
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.12em;
@@ -146,7 +146,7 @@
 
 .stage-number {
     display: block;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     font-size: 0.8rem;
     font-weight: 600;
     margin-bottom: 30px;
@@ -217,7 +217,7 @@ footer {
 }
 
 .footer-links a:hover {
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 .footer-credit {
@@ -280,7 +280,7 @@ footer {
 .learn-intro-side span {
     display: block;
     margin-top: 35px;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     font-size: 0.75rem;
     letter-spacing: 1.5px;
 }
@@ -381,12 +381,12 @@ footer {
 }
 
 .journey-stage:hover .stage-topic {
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 .stage-number {
     font-size: 1.5rem;
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     font-weight: 500;
 }
 
@@ -432,7 +432,7 @@ footer {
 }
 
 .back-link:hover {
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
 
 .lesson-header h1 {
@@ -461,7 +461,7 @@ footer {
 }
 
 .lesson-number {
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     font-size: 0.72rem;
     letter-spacing: 1.5px;
 }
@@ -491,7 +491,7 @@ footer {
 }
 
 .lesson-note span {
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     font-size: 0.72rem;
     letter-spacing: 1.4px;
 }
@@ -537,7 +537,7 @@ footer {
     line-height: 1.7;
 }
 /* Inline Code */
-.lesson-text p code {
+.lesson-text :is(p, li) code {
     padding: 2px 6px;
     background: var(--color-accent-soft);
     border-radius: 4px;
@@ -570,4 +570,104 @@ footer {
 .lesson-complete .primary-button {
     display: inline-block;
     margin-top: 15px;
+}
+
+/* ==============================
+   NAVIGATION — CURRENT PAGE
+================================= */
+
+.main-nav a[aria-current] {
+    color: var(--color-text);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+}
+
+/* ==============================
+   ROADMAP — AVAILABLE / UPCOMING
+================================= */
+
+.journey-stage {
+    position: relative;
+}
+
+.stage-topic {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.stage-status {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+}
+
+/* Available: whole row is clickable through the title link */
+
+.journey-stage.is-available h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.journey-stage.is-available h3 a:focus-visible {
+    outline: none;
+}
+
+.journey-stage.is-available h3 a:focus-visible::after {
+    outline: 2px solid var(--color-accent-text);
+    outline-offset: -2px;
+    border-radius: var(--radius-small);
+}
+
+.journey-stage.is-available:hover h3 {
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-underline-offset: 4px;
+}
+
+.journey-stage.is-available .stage-status {
+    color: var(--color-accent-text);
+}
+
+/* Upcoming: no hover effect, quieter title, dashed status tag */
+
+.journey-stage.is-upcoming h3 {
+    color: var(--color-muted);
+}
+
+.journey-stage.is-upcoming .stage-status {
+    padding: 3px 10px;
+    border: 1px dashed rgba(37, 37, 37, 0.35);
+    border-radius: 999px;
+    color: var(--color-muted);
+}
+
+.journey-stage.is-upcoming:hover {
+    background: transparent;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 0;
+}
+
+.journey-stage.is-upcoming:hover h3,
+.journey-stage.is-upcoming:hover p,
+.journey-stage.is-upcoming:hover .stage-topic {
+    color: var(--color-muted);
+}
+.journey-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    margin-top: 28px;
+}
+
+.journey-summary span {
+    color: var(--color-accent-text);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 1.2px;
 }

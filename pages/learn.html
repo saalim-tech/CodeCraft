@@ -8,6 +8,10 @@
 
     <title>Learn Python — CodeCraft</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/components.css">
     <link rel="stylesheet" href="../css/responsive.css">
@@ -21,13 +25,13 @@
             <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
 
             <nav class="main-nav" aria-label="Main navigation">
-                <a href="learn.html">Learn</a>
+                <a href="learn.html" aria-current="page">Learn</a>
                 <a href="practice.html">Practice</a>
                 <a href="projects.html">Projects</a>
                 <a href="about.html">About</a>
             </nav>
 
-            <a href="learn.html" class="header-cta">Start Learning</a>
+            <a href="../lessons/introduction.html" class="header-cta">Start Learning</a>
 
         </div>
     </header>
@@ -53,7 +57,7 @@
                 </p>
 
                 <a href="../lessons/introduction.html" class="primary-button">
-                    Explore the learning path
+                    Start Lesson 1
                 </a>
 
             </div>
@@ -92,6 +96,11 @@
                     Every concept you learn will become another
                     piece of your first Python project.
                 </p>
+                <div class="journey-summary">
+                    <span>08 LEARNING STAGES</span>
+                    <span>01 COMPLETE PROJECT</span>
+                    <span>BEGINNER FRIENDLY</span>
+                </div>
 
             </div>
 
@@ -105,14 +114,23 @@
 
                     <h3>Student Management System</h3>
 
-                    <p>Build it from scratch, with every lesson.</p>
+                    <p>
+                        Build a program that collects student details,
+                        calculates marks, manages records, and saves information.
+                    </p>
 
                 </div>
 
                 <div class="journey-progress">
 
-                    <span>PROJECT DEVELOPMENT</span>
-                    <span>08 STAGES</span>
+                    <span>WHAT YOU'LL BUILD</span>
+
+                    <ul>
+                        <li>Student registration</li>
+                        <li>Marks and results</li>
+                        <li>Record management</li>
+                        <li>Data storage</li>
+                    </ul>
 
                 </div>
 
@@ -120,78 +138,87 @@
 
 
             <!-- Eight Learning Stages -->
+            <!-- Stage → file: 01 introduction · 02 variables · 03 operators · 04 conditions
+                 05 collections · 06 loops · 07 functions · 08 file-handling
+                 When a lesson is built: add class "is-available" (replace "is-upcoming"),
+                 wrap its <h3> text in a link, and swap the status tag. -->
             <div class="journey-stages">
 
-                <article class="journey-stage">
+                <article class="journey-stage is-available">
                     <span class="stage-number">01</span>
+
                     <div>
-                        <h3>Your first interaction</h3>
+                        <h3><a href="../lessons/introduction.html">Your first interaction</a></h3>
                         <p>Learn print() and input() to communicate with the user.</p>
                     </div>
-                    <span class="stage-topic">BASICS</span>
+
+                    <span class="stage-topic">
+                        BASICS
+                        <span class="stage-status">START LESSON <span aria-hidden="true">→</span></span>
+                    </span>
                 </article>
 
-                <article class="journey-stage">
+                <article class="journey-stage is-upcoming">
                     <span class="stage-number">02</span>
                     <div>
                         <h3>Store student information</h3>
                         <p>Use variables and data types to store student details.</p>
                     </div>
-                    <span class="stage-topic">VARIABLES</span>
+                    <span class="stage-topic">VARIABLES<span class="stage-status">COMING SOON</span></span>
                 </article>
 
-                <article class="journey-stage">
+                <article class="journey-stage is-upcoming">
                     <span class="stage-number">03</span>
                     <div>
                         <h3>Calculate student marks</h3>
                         <p>Use operators to calculate totals and averages.</p>
                     </div>
-                    <span class="stage-topic">OPERATORS</span>
+                    <span class="stage-topic">OPERATORS<span class="stage-status">COMING SOON</span></span>
                 </article>
 
-                <article class="journey-stage">
+                <article class="journey-stage is-upcoming">
                     <span class="stage-number">04</span>
                     <div>
                         <h3>Build a result system</h3>
                         <p>Use conditions to determine student results.</p>
                     </div>
-                    <span class="stage-topic">CONDITIONS</span>
+                    <span class="stage-topic">CONDITIONS<span class="stage-status">COMING SOON</span></span>
                 </article>
 
-                <article class="journey-stage">
+                <article class="journey-stage is-upcoming">
                     <span class="stage-number">05</span>
                     <div>
                         <h3>Manage multiple students</h3>
                         <p>Organize student records using lists and dictionaries.</p>
                     </div>
-                    <span class="stage-topic">COLLECTIONS</span>
+                    <span class="stage-topic">COLLECTIONS<span class="stage-status">COMING SOON</span></span>
                 </article>
 
-                <article class="journey-stage">
+                <article class="journey-stage is-upcoming">
                     <span class="stage-number">06</span>
                     <div>
                         <h3>Create a menu system</h3>
                         <p>Use loops to keep the program running.</p>
                     </div>
-                    <span class="stage-topic">LOOPS</span>
+                    <span class="stage-topic">LOOPS<span class="stage-status">COMING SOON</span></span>
                 </article>
 
-                <article class="journey-stage">
+                <article class="journey-stage is-upcoming">
                     <span class="stage-number">07</span>
                     <div>
                         <h3>Organize the program</h3>
                         <p>Use functions to separate different features.</p>
                     </div>
-                    <span class="stage-topic">FUNCTIONS</span>
+                    <span class="stage-topic">FUNCTIONS<span class="stage-status">COMING SOON</span></span>
                 </article>
 
-                <article class="journey-stage">
+                <article class="journey-stage is-upcoming">
                     <span class="stage-number">08</span>
                     <div>
                         <h3>Save student records</h3>
                         <p>Learn file handling to preserve information.</p>
                     </div>
-                    <span class="stage-topic">FILE HANDLING</span>
+                    <span class="stage-topic">FILE HANDLING<span class="stage-status">COMING SOON</span></span>
                 </article>
 
             </div>
@@ -199,6 +226,29 @@
         </section>
 
     </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+                <p>Learn by building. Grow by understanding.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="learn.html">Learn</a>
+                <a href="practice.html">Practice</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+            </div>
+
+            <p class="footer-credit">Built with curiosity and code.</p>
+
+        </div>
+
+    </footer>
 
 </body>
 

@@ -282,3 +282,32 @@
         text-align: center;
     }
 }
+
+/* Roadmap Status — Mobile */
+@media (max-width: 600px) {
+    .stage-topic {
+        align-items: flex-start;
+    }
+    .journey-progress {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.journey-progress ul {
+    margin: 0;
+    padding-left: 18px;
+    display: grid;
+    gap: 7px;
+}
+
+.journey-progress li {
+    color: #C4C1BA;
+    line-height: 1.5;
+}
+    .journey-stage.is-upcoming:hover {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+}

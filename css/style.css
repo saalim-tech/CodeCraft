@@ -5,10 +5,11 @@
     --color-surface: #FFFEFA;
 
     --color-text: #252525;
-    --color-muted: #77746D;
+    --color-muted: #64615A;
 
     --color-accent: #C47B45;
     --color-accent-soft: #E9DED2;
+    --color-accent-text: #8F4F22;
 
     --color-sage: #829078;
 
@@ -183,7 +184,7 @@ header {
 }
 
 .hero-label {
-    color: var(--color-accent);
+    color: var(--color-accent-text);
     font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.14em;
@@ -244,5 +245,5 @@ header {
 
 .secondary-button:hover {
     border-color: var(--color-accent);
-    color: var(--color-accent);
+    color: var(--color-accent-text);
 }
