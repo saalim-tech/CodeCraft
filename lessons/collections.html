@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Learn Python lists and dictionaries while building a student management system with CodeCraft.">
+
+    <title>Python Lists & Dictionaries — CodeCraft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="site-header">
+
+            <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="../pages/learn.html" aria-current="true">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </nav>
+
+            <a href="../pages/learn.html" class="header-cta">Learning Path</a>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="lesson-page">
+            <div class="lesson-header">
+                <span class="lesson-eyebrow">STAGE 05 — LISTS & DICTIONARIES</span>
+
+                <h1>Manage Multiple Student Records.</h1>
+
+                <p>
+                    Learn how to store, organize, and manage multiple student
+                    records using Python lists and dictionaries.
+                </p>
+            </div>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">01 / UNDERSTANDING COLLECTIONS</span>
+                    <h2>One student is easy. What about many?</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        So far, our Student Management System has stored information
+                        about one student using separate variables.
+                    </p>
+
+                    <p>
+                        But imagine managing 50 or 100 students. Creating separate
+                        variables for every student would quickly become difficult
+                        to manage.
+                    </p>
+
+                    <p>
+                        This is where <strong>collections</strong> come in.
+                        Collections allow us to store multiple values together
+                        and organize information more efficiently.
+                    </p>
+
+                    <p>
+                        Python provides different collection types. In this stage,
+                        we'll focus on two important ones:
+                    </p>
+
+                    <ul>
+                        <li>
+                            <strong>Lists:</strong> Store multiple values in an
+                            ordered collection.
+                        </li>
+                        <li>
+                            <strong>Dictionaries:</strong> Store information as
+                            key-value pairs.
+                        </li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>WHY DO WE NEED THEM?</span>
+                        <p>
+                            We'll use lists to manage multiple student records
+                            and dictionaries to organize each student's
+                            information, such as name, age, and marks.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">02 / INTRODUCING LISTS</span>
+                    <h2>Store multiple values together.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        A Python list allows us to store multiple values inside
+                        a single variable instead of creating a separate variable
+                        for every value.
+                    </p>
+
+                    <p>
+                        We create a list using square brackets <code>[]</code>
+                        and separate each value with a comma.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">CREATING A LIST</span>
+                        <pre><code>student_names = ["Alex", "Sam", "Jordan"]
+
+print(student_names)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>['Alex', 'Sam', 'Jordan']</pre>
+                    </div>
+
+                    <p>
+                        Notice that all three student names are stored inside
+                        one variable called <code>student_names</code>.
+                    </p>
+
+                    <p>
+                        Lists can also store numbers and other types of values.
+                        For example:
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">A LIST OF MARKS</span>
+                        <pre><code>student_marks = [85, 90, 78]
+
+print(student_marks)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>[85, 90, 78]</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            Lists keep values in order, allow duplicate values,
+                            and can be changed after they are created.
+                            We'll explore how to access and modify them next.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a list called <code>subjects</code> containing
+                            three school subjects. Print the list and check
+                            the output.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">03 / ACCESSING LIST ITEMS</span>
+                    <h2>Find exactly what you need.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Sometimes we don't need the entire list. We only need
+                        one particular value from it.
+                    </p>
+
+                    <p>
+                        Python allows us to access individual list items using
+                        their index. An index is the position of an item in a list.
+                    </p>
+
+                    <p>
+                        Remember: Python starts counting from <strong>0</strong>,
+                        not 1.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">ACCESSING LIST ITEMS</span>
+                        <pre><code>student_names = ["Alex", "Sam", "Jordan"]
+
+print(student_names[0])
+print(student_names[1])
+print(student_names[2])</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Alex
+Sam
+Jordan</pre>
+                    </div>
+
+                    <p>
+                        Here's how the indexes work:
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">LIST INDEXES</span>
+                        <pre><code>Index:  0       1       2
+        Alex    Sam     Jordan</code></pre>
+                    </div>
+
+                    <p>
+                        We can also access items from the end of a list
+                        using negative indexes.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">NEGATIVE INDEXING</span>
+                        <pre><code>student_names = ["Alex", "Sam", "Jordan"]
+
+print(student_names[-1])</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Jordan</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            Index <code>0</code> accesses the first item,
+                            while index <code>-1</code> accesses the last item.
+                            Trying to access an index that doesn't exist
+                            will cause an <code>IndexError</code>.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a list of five student names.
+                            Print the first, third, and last names using indexes.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">04 / MODIFYING LISTS</span>
+                    <h2>Update your student records.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Lists are mutable, which means we can change their contents
+                        after creating them.
+                    </p>
+
+                    <p>
+                        Let's explore three common ways to modify a list.
+                    </p>
+
+                    <h3>1. Updating an item</h3>
+
+                    <p>
+                        We can replace an existing value by using its index
+                        and assigning it a new value.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">UPDATING A LIST ITEM</span>
+                        <pre><code>student_names = ["Alex", "Sam", "Jordan"]
+
+student_names[1] = "Taylor"
+
+print(student_names)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>['Alex', 'Taylor', 'Jordan']</pre>
+                    </div>
+
+                    <h3>2. Adding an item</h3>
+
+                    <p>
+                        The <code>append()</code> method adds a new item
+                        to the end of a list.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">ADDING A STUDENT</span>
+                        <pre><code>student_names = ["Alex", "Sam"]
+
+student_names.append("Jordan")
+
+print(student_names)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>['Alex', 'Sam', 'Jordan']</pre>
+                    </div>
+
+                    <h3>3. Removing an item</h3>
+
+                    <p>
+                        The <code>remove()</code> method removes an item
+                        by its value.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">REMOVING A STUDENT</span>
+                        <pre><code>student_names = ["Alex", "Sam", "Jordan"]
+
+student_names.remove("Sam")
+
+print(student_names)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>['Alex', 'Jordan']</pre>
+                    </div>
+
+                    <p>
+                        We can also use <code>pop()</code> to remove an item
+                        by its index. If we don't provide an index,
+                        it removes the last item.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">USING POP()</span>
+                        <pre><code>student_names = ["Alex", "Sam", "Jordan"]
+
+removed_student = student_names.pop()
+
+print("Removed:", removed_student)
+print("Remaining:", student_names)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Removed: Jordan
+Remaining: ['Alex', 'Sam']</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            <code>append()</code> adds an item,
+                            <code>remove()</code> removes an item by value,
+                            and <code>pop()</code> removes an item by index
+                            and returns the removed value.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a list of four student names.
+                            Update one name, add a new student using
+                            <code>append()</code>, and remove one student.
+                            Print the final list.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">05 / LIST LENGTH & LOOPING</span>
+                    <h2>Work with every student.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        When managing student records, we often need to know
+                        how many students are stored in a list.
+                    </p>
+
+                    <p>
+                        Python provides the <code>len()</code> function
+                        to count the number of items in a list.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">COUNTING STUDENTS</span>
+                        <pre><code>student_names = ["Alex", "Sam", "Jordan"]
+
+total_students = len(student_names)
+
+print("Total Students:", total_students)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Total Students: 3</pre>
+                    </div>
+
+                    <p>
+                        But what if we want to display every student without
+                        accessing each index separately?
+                    </p>
+
+                    <p>
+                        We can use a <code>for</code> loop to go through
+                        each item in a list.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">DISPLAYING ALL STUDENTS</span>
+                        <pre><code>student_names = ["Alex", "Sam", "Jordan"]
+
+for student in student_names:
+    print(student)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Alex
+Sam
+Jordan</pre>
+                    </div>
+
+                    <p>
+                        Python takes each name from the list, one at a time,
+                        and stores it in the variable <code>student</code>.
+                        The indented code runs for every item.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            <code>len()</code> counts the items in a list.
+                            A <code>for</code> loop lets us work with each
+                            item automatically. We'll explore loops in
+                            greater detail in Stage 6.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a list containing five student names.
+                            Print the total number of students using
+                            <code>len()</code>, then use a
+                            <code>for</code> loop to display every name.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">06 / INTRODUCING DICTIONARIES</span>
+                    <h2>Give every piece of information a name.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        A list stores multiple values using positions called indexes.
+                        But when managing student records, remembering which position
+                        represents the name, age, or marks can become confusing.
+                    </p>
+
+                    <p>
+                        Python dictionaries solve this problem by storing information
+                        as <strong>key-value pairs</strong>.
+                    </p>
+
+                    <p>
+                        Each key acts as a label for its value. We create a dictionary
+                        using curly brackets <code>{}</code>.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">CREATING A DICTIONARY</span>
+                        <pre><code>student = {
+    "name": "Alex",
+    "age": 17,
+    "marks": 85
+}
+
+print(student)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>{'name': 'Alex', 'age': 17, 'marks': 85}</pre>
+                    </div>
+
+                    <p>
+                        Let's understand how these key-value pairs work:
+                    </p>
+
+                    <ul>
+                        <li><code>"name"</code> is a key, and <code>"Alex"</code> is its value.</li>
+                        <li><code>"age"</code> is a key, and <code>17</code> is its value.</li>
+                        <li><code>"marks"</code> is a key, and <code>85</code> is its value.</li>
+                    </ul>
+
+                    <p>
+                        Unlike lists, dictionaries use meaningful keys instead
+                        of numerical indexes to organize information.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>WHY DO WE NEED DICTIONARIES?</span>
+                        <p>
+                            Each student has different information, such as a name,
+                            age, and marks. Dictionaries allow us to keep all that
+                            information together in one organized record.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a dictionary called <code>student</code>
+                            containing a name, age, and school.
+                            Print the dictionary and identify its keys and values.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">07 / ACCESSING DICTIONARY VALUES</span>
+                    <h2>Find student information by its key.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Each dictionary value is connected to a key.
+                        We can use that key to retrieve the information we need.
+                    </p>
+
+                    <p>
+                        Let's access a student's name, age, and marks.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">ACCESSING VALUES</span>
+                        <pre><code>student = {
+    "name": "Alex",
+    "age": 17,
+    "marks": 85
+}
+
+print(student["name"])
+print(student["age"])
+print(student["marks"])</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Alex
+17
+85</pre>
+                    </div>
+
+                    <p>
+                        Notice that we use the key inside square brackets
+                        instead of using a numerical index.
+                    </p>
+
+                    <p>
+                        Python also provides the <code>get()</code> method
+                        to retrieve values safely.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">USING GET()</span>
+                        <pre><code>student = {
+    "name": "Alex",
+    "age": 17
+}
+
+print(student.get("name"))
+print(student.get("marks"))</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Alex
+None</pre>
+                    </div>
+
+                    <p>
+                        If a key doesn't exist, square bracket access raises
+                        a <code>KeyError</code>. The <code>get()</code> method
+                        returns <code>None</code> by default when the key
+                        is missing.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            Use <code>student["name"]</code> or
+                            <code>student.get("name")</code> to retrieve
+                            dictionary values using their keys.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a student dictionary with a name, age,
+                            and marks. Print each value using its key.
+                            Then try accessing a key that doesn't exist
+                            using <code>get()</code>.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">08 / MODIFYING DICTIONARIES</span>
+                    <h2>Keep student information up to date.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Just like lists, dictionaries can be modified after
+                        they are created. We can update values, add new keys,
+                        and remove information.
+                    </p>
+
+                    <h3>1. Updating a value</h3>
+
+                    <p>
+                        We can update an existing value by assigning a new
+                        value to its key.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">UPDATING STUDENT MARKS</span>
+                        <pre><code>student = {
+    "name": "Alex",
+    "age": 17,
+    "marks": 85
+}
+
+student["marks"] = 92
+
+print(student)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>{'name': 'Alex', 'age': 17, 'marks': 92}</pre>
+                    </div>
+
+                    <h3>2. Adding a new key</h3>
+
+                    <p>
+                        If we assign a value to a key that doesn't exist,
+                        Python adds that key to the dictionary.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">ADDING STUDENT INFORMATION</span>
+                        <pre><code>student = {
+    "name": "Alex",
+    "age": 17
+}
+
+student["school"] = "Central School"
+
+print(student)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>{'name': 'Alex', 'age': 17, 'school': 'Central School'}</pre>
+                    </div>
+
+                    <h3>3. Removing a key</h3>
+
+                    <p>
+                        The <code>pop()</code> method removes a key and
+                        returns its value.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">REMOVING STUDENT INFORMATION</span>
+                        <pre><code>student = {
+    "name": "Alex",
+    "age": 17,
+    "marks": 85
+}
+
+removed_marks = student.pop("marks")
+
+print("Removed Marks:", removed_marks)
+print("Student Record:", student)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Removed Marks: 85
+Student Record: {'name': 'Alex', 'age': 17}</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            Assign a new value to update a key, assign a value
+                            to a new key to add information, and use
+                            <code>pop()</code> to remove a key.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a student dictionary. Update the student's
+                            marks, add a new key called
+                            <code>"subject"</code>, and remove the age.
+                            Print the final dictionary.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">09 / LISTS & DICTIONARIES TOGETHER</span>
+                    <h2>Manage multiple student records.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        A dictionary is useful for storing one student's information.
+                        But our Student Management System needs to manage multiple
+                        students.
+                    </p>
+
+                    <p>
+                        We can solve this by creating a list of dictionaries.
+                        Each dictionary represents one student, while the list
+                        stores all the student records together.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">CREATING STUDENT RECORDS</span>
+                        <pre><code>students = [
+    {
+        "name": "Alex",
+        "age": 17,
+        "marks": 85
+    },
+    {
+        "name": "Sam",
+        "age": 18,
+        "marks": 92
+    },
+    {
+        "name": "Jordan",
+        "age": 17,
+        "marks": 78
+    }
+]
+
+print(students)</code></pre>
+                    </div>
+
+                    <p>
+                        Now we have three student records stored inside one list.
+                        Each student has their own dictionary containing their
+                        name, age, and marks.
+                    </p>
+
+                    <h3>Accessing individual student records</h3>
+
+                    <p>
+                        We can use list indexes to select a student and dictionary
+                        keys to retrieve their information.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">ACCESSING STUDENT INFORMATION</span>
+                        <pre><code>print(students[0]["name"])
+print(students[1]["marks"])
+print(students[2]["age"])</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Alex
+92
+17</pre>
+                    </div>
+
+                    <p>
+                        Notice how we combine both structures:
+                    </p>
+
+                    <ul>
+                        <li><code>students[0]</code> selects the first student.</li>
+                        <li><code>["name"]</code> retrieves that student's name.</li>
+                    </ul>
+
+                    <h3>Adding another student</h3>
+
+                    <p>
+                        We can add a new dictionary to our list using
+                        <code>append()</code>.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">REGISTERING ANOTHER STUDENT</span>
+                        <pre><code>new_student = {
+    "name": "Taylor",
+    "age": 18,
+    "marks": 88
+}
+
+students.append(new_student)
+
+print("Total Students:", len(students))</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Total Students: 4</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>PROJECT CONNECTION</span>
+                        <p>
+                            Our Student Management System can now store multiple
+                            complete student records in one organized structure.
+                            This will become the foundation for managing students
+                            in the coming lessons.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a list containing two student dictionaries.
+                            Give each student a name, age, and marks.
+                            Add a third student using <code>append()</code>,
+                            then print the total number of students.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">10 / PROJECT CHECKPOINT</span>
+                    <h2>Build your student record collection.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Our Student Management System can now store multiple
+                        student records. Let's put everything together in one
+                        small program.
+                    </p>
+
+                    <p>
+                        We'll create student dictionaries, store them inside
+                        a list, display their information, and count the
+                        registered students.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">STUDENT MANAGEMENT SYSTEM</span>
+                        <pre><code>students = [
+    {
+        "name": "Alex",
+        "age": 17,
+        "marks": 85
+    },
+    {
+        "name": "Sam",
+        "age": 18,
+        "marks": 92
+    },
+    {
+        "name": "Jordan",
+        "age": 17,
+        "marks": 78
+    }
+]
+
+# Display all student records
+for student in students:
+    print("Name:", student["name"])
+    print("Age:", student["age"])
+    print("Marks:", student["marks"])
+    print("----------------")
+
+# Display total students
+print("Total Students:", len(students))</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Name: Alex
+Age: 17
+Marks: 85
+----------------
+Name: Sam
+Age: 18
+Marks: 92
+----------------
+Name: Jordan
+Age: 17
+Marks: 78
+----------------
+Total Students: 3</pre>
+                    </div>
+
+                    <p>
+                        Let's understand what happens:
+                    </p>
+
+                    <ul>
+                        <li>Each dictionary stores one student's information.</li>
+                        <li>The list keeps all student records together.</li>
+                        <li>The <code>for</code> loop visits each student.</li>
+                        <li>The dictionary keys retrieve individual details.</li>
+                        <li><code>len()</code> counts the registered students.</li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>WHAT YOU BUILT</span>
+                        <p>
+                            You've created an organized collection of student
+                            records. Your program can now store and display
+                            information about multiple students.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Add a fourth student to the list. Give them a name,
+                            age, and marks. Run the program and check whether
+                            all four records appear correctly.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">11 / LESSON RECAP</span>
+                    <h2>You can now manage multiple student records.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        You've learned how Python collections help us
+                        store, organize, and manage information.
+                    </p>
+
+                    <ul>
+                        <li><strong>Lists:</strong> Store multiple values together.</li>
+                        <li><strong>Indexes:</strong> Access individual list items.</li>
+                        <li><strong>append():</strong> Add items to a list.</li>
+                        <li><strong>remove() and pop():</strong> Remove list items.</li>
+                        <li><strong>len():</strong> Count the number of items.</li>
+                        <li><strong>Dictionaries:</strong> Organize information using key-value pairs.</li>
+                        <li><strong>get():</strong> Retrieve dictionary values safely.</li>
+                        <li><strong>Dictionary modification:</strong> Add, update, and remove information.</li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>PROJECT PROGRESS</span>
+                        <p>
+                            Your Student Management System can now store
+                            multiple student records, organize their details,
+                            and display information for every student.
+                        </p>
+                    </div>
+
+                    <p>
+                        In the next stage, we'll explore loops in greater detail
+                        and learn how to build repetitive tasks and interactive
+                        menu systems.
+                    </p>
+
+                </div>
+
+                <div class="lesson-navigation">
+                    <a href="loops.html" class="button button-primary">
+                        Next: Python Loops →
+                    </a>
+                </div>
+
+            </section>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+                <p>Learn by building. Grow by understanding.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../pages/learn.html">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </div>
+
+            <p class="footer-credit">Built with curiosity and code.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

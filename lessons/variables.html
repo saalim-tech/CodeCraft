@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn Python fundamentals and build your first project with CodeCraft.">
+
+    <title>Variables & Data Types — CodeCraft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="site-header">
+
+            <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="../pages/learn.html" aria-current="true">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </nav>
+
+            <a href="../pages/learn.html" class="header-cta">Learning Path</a>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="lesson-page">
+
+            <div class="lesson-header">
+
+                <a href="../pages/learn.html" class="back-link">
+                    ← Back to learning path
+                </a>
+
+                <p class="section-label">STAGE 02 — VARIABLES & DATA TYPES</p>
+
+                <h1>Store Student Information.</h1>
+
+                <p class="lesson-description">
+                    Learn how to store, organize, and use information
+                    as we build the next part of our Student Management System.
+                </p>
+
+            </div>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">01 / UNDERSTANDING VARIABLES</span>
+                    <h2>What is a variable?</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Imagine registering a student in our Student Management System.
+                        We need to remember their name, age, and marks.
+                    </p>
+
+                    <p>
+                        Instead of writing this information again and again,
+                        we can store it in something called a <strong>variable</strong>.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>THINK ABOUT IT</span>
+                        <p>
+                            Think of a variable as a labelled container.
+                            It holds information that our program can use whenever needed.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">02 / CREATING VARIABLES</span>
+                    <h2>Give your information a name.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        In Python, we create a variable by giving it a name
+                        and assigning a value using the <code>=</code> operator.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_name = "Alex"</code></pre>
+                    </div>
+
+                    <p>
+                        Here, <code>student_name</code> is the variable name,
+                        and <code>"Alex"</code> is the value stored inside it.
+                    </p>
+
+                    <p>
+                        Now we can use that variable whenever we need the student's name.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_name = "Alex"
+
+print(student_name)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Alex</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            The <code>=</code> symbol assigns a value to a variable.
+                            It doesn't mean "equal to" in the mathematical sense here.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a variable called <code>student_name</code>
+                            and store your own name in it. Then display it using
+                            <code>print()</code>.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">03 / UPDATING VARIABLES</span>
+                    <h2>A variable can change.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        A variable doesn't have to keep the same value forever.
+                        We can assign a new value to it whenever our program needs to.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_name = "Alex"
+
+print(student_name)
+
+student_name = "Sam"
+
+print(student_name)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Alex
+Sam</pre>
+                    </div>
+
+                    <p>
+                        First, Python stores <code>"Alex"</code> in
+                        <code>student_name</code>. Later, we assign
+                        <code>"Sam"</code> to the same variable.
+                        The new value replaces the previous one.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>THINK ABOUT IT</span>
+                        <p>
+                            Imagine a student updates their name in our system.
+                            Instead of creating another variable, we can update
+                            the existing student's information.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Store a student's name in a variable.
+                            Print it, change the name, and print it again.
+                            Observe how the output changes.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">04 / INTRODUCING DATA TYPES</span>
+                    <h2>Not all information is the same.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        In our Student Management System, we need to store
+                        different kinds of information.
+                    </p>
+
+                    <p>
+                        A student's name is text, their age is a whole number,
+                        and their marks might contain a decimal value.
+                        Python uses data types to identify these different kinds of values.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>FOUR BASIC DATA TYPES</span>
+                        <p>
+                            Python has several built-in data types.
+                            Let's understand four that we'll use in our project.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">05 / STRINGS & INTEGERS</span>
+                    <h2>Working with text and numbers.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Let's begin with two data types we'll use frequently
+                        in our Student Management System.
+                    </p>
+
+                    <h3>1. String (str)</h3>
+
+                    <p>
+                        A string is text. It can contain letters, words,
+                        numbers, and symbols. We write strings inside quotes.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_name = "Alex"
+student_city = "Ahmedabad"
+
+print(student_name)
+print(student_city)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Alex
+Ahmedabad</pre>
+                    </div>
+
+                    <h3>2. Integer (int)</h3>
+
+                    <p>
+                        An integer is a whole number without a decimal point.
+                        We can use integers to store things like a student's age.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_age = 17
+
+print(student_age)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>17</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            <code>"17"</code> is a string because it's inside quotes.
+                            <code>17</code> is an integer because it's a whole number
+                            without quotes.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create two variables: one to store a student's name
+                            and another to store their age. Print both values.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">06 / FLOATS & BOOLEANS</span>
+                    <h2>Numbers with decimals and True or False.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <h3>3. Float (float)</h3>
+
+                    <p>
+                        A float is a number that contains a decimal point.
+                        We can use it to store values such as marks with decimal places.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_marks = 87.5
+
+print(student_marks)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>87.5</pre>
+                    </div>
+
+                    <h3>4. Boolean (bool)</h3>
+
+                    <p>
+                        A Boolean stores one of two values:
+                        <code>True</code> or <code>False</code>.
+                        We can use it to represent a condition, such as whether
+                        a student has submitted an assignment.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>assignment_submitted = True
+
+print(assignment_submitted)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>True</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            Python uses <code>True</code> and <code>False</code>
+                            with capital first letters. They are not written inside quotes.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a float variable for a student's marks and a Boolean
+                            variable to represent whether they are registered.
+                            Print both values.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">07 / PROJECT CHECKPOINT</span>
+                    <h2>Build a student record.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        We now know how to create variables and use different data types.
+                        Let's combine them to store a student's information.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">STUDENT MANAGEMENT SYSTEM</span>
+                        <pre><code>student_name = "Alex"
+student_age = 17
+student_marks = 87.5
+assignment_submitted = True
+
+print("Student Name:", student_name)
+print("Student Age:", student_age)
+print("Student Marks:", student_marks)
+print("Assignment Submitted:", assignment_submitted)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Student Name: Alex
+Student Age: 17
+Student Marks: 87.5
+Assignment Submitted: True</pre>
+                    </div>
+
+                    <p>
+                        Notice how each variable stores a different kind of information.
+                        Together, they represent one student's record.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>WHAT YOU BUILT</span>
+                        <p>
+                            Your Student Management System can now store a student's
+                            name, age, marks, and assignment status.
+                            You're building the foundation for a real student record.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a record for another student.
+                            Use your own values and include all four data types.
+                            Then display the information using print().
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content lesson-complete">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">08 / LESSON RECAP</span>
+                    <h2>You can now store information.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Let's review what you've learned in this lesson:
+                    </p>
+
+                    <ul class="lesson-recap-list">
+                        <li>Variables store information using names.</li>
+                        <li>We use <code>=</code> to assign values.</li>
+                        <li>Variable values can be updated.</li>
+                        <li><code>str</code> stores text.</li>
+                        <li><code>int</code> stores whole numbers.</li>
+                        <li><code>float</code> stores decimal numbers.</li>
+                        <li><code>bool</code> stores <code>True</code> or <code>False</code>.</li>
+                    </ul>
+
+                    <p>
+                        Your Student Management System can now store student information.
+                        Next, we'll use operators to calculate marks and results.
+                    </p>
+
+                    <a href="operators.html" class="primary-button">
+                        Next: Python Operators →
+                    </a>
+
+                </div>
+
+            </section>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+                <p>Learn by building. Grow by understanding.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../pages/learn.html">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </div>
+
+            <p class="footer-credit">Built with curiosity and code.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

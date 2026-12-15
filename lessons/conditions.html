@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn Python conditions and build a student result system with CodeCraft.">
+
+    <title>Python Conditions — CodeCraft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="site-header">
+
+            <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="../pages/learn.html" aria-current="true">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </nav>
+
+            <a href="../pages/learn.html" class="header-cta">Learning Path</a>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="lesson-page">
+            <div class="lesson-header">
+
+                <a href="../pages/learn.html" class="back-link">
+                    ← Back to learning path
+                </a>
+
+                <p class="section-label">STAGE 04 — PYTHON CONDITIONS</p>
+
+                <h1>Build a Result System.</h1>
+
+                <p class="lesson-description">
+                    Teach your program to make decisions using conditions
+                    as we build a grading system for our Student Management System.
+                </p>
+
+            </div>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">01 / UNDERSTANDING CONDITIONS</span>
+                    <h2>Teach your program to make decisions.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Until now, our program has followed instructions one after another.
+                        But what if we want it to behave differently depending on a result?
+                    </p>
+
+                    <p>
+                        That's where conditions come in. Conditions allow Python
+                        to check whether something is true or false and choose
+                        what instruction to execute.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>THINK ABOUT IT</span>
+                        <p>
+                            Imagine a student scores 85 marks in an exam.
+                            Our Student Management System should be able to check
+                            whether the student has passed or failed.
+                            How can we teach the program to make that decision?
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">02 / THE IF STATEMENT</span>
+                    <h2>Make your first decision.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        The <code>if</code> statement allows Python to execute
+                        a block of code only when a condition is true.
+                    </p>
+
+                    <p>
+                        Let's check whether a student has scored at least
+                        35 marks to pass an exam.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_marks = 85
+
+if student_marks >= 35:
+    print("Student has passed!")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Student has passed!</pre>
+                    </div>
+
+                    <p>Let's understand what happened:</p>
+
+                    <ul class="lesson-recap-list">
+                        <li><code>if</code> tells Python to check a condition.</li>
+                        <li><code>student_marks >= 35</code> checks whether the marks are at least 35.</li>
+                        <li><code>:</code> marks the beginning of the code block.</li>
+                        <li>The indented <code>print()</code> instruction runs when the condition is true.</li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>IMPORTANT</span>
+                        <p>
+                            Python uses indentation (spaces at the beginning of a line)
+                            to identify which instructions belong inside an
+                            <code>if</code> block. Don't forget the colon after the condition.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Change <code>student_marks</code> to 25.
+                            Run the program again. Does the message appear?
+                            Think about why.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">03 / THE ELSE STATEMENT</span>
+                    <h2>What happens when the condition is false?</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        An <code>if</code> statement runs code when its condition
+                        is true. But what if the condition is false?
+                    </p>
+
+                    <p>
+                        That's where <code>else</code> comes in.
+                        It tells Python what to do when the <code>if</code>
+                        condition isn't satisfied.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_marks = 25
+
+if student_marks >= 35:
+    print("Student has passed!")
+else:
+    print("Student has failed.")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Student has failed.</pre>
+                    </div>
+
+                    <p>
+                        Python checks whether the marks are at least 35.
+                        Since 25 is below 35, the <code>if</code> condition is false,
+                        so Python executes the <code>else</code> block.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            An <code>if</code> and <code>else</code> structure
+                            gives Python two possible paths. Only one of these
+                            blocks runs in this example.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Change <code>student_marks</code> to 45, then 20.
+                            Run the program each time and observe which message appears.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">04 / THE ELIF STATEMENT</span>
+                    <h2>Handle multiple conditions.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Sometimes, two outcomes aren't enough.
+                        We might want to assign different grades depending
+                        on how many marks a student receives.
+                    </p>
+
+                    <p>
+                        Python provides <code>elif</code>, which means
+                        "else if". It allows us to check another condition
+                        when the previous condition is false.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_marks = 85
+
+if student_marks >= 90:
+    print("Grade: A")
+elif student_marks >= 75:
+    print("Grade: B")
+elif student_marks >= 50:
+    print("Grade: C")
+else:
+    print("Grade: Needs Improvement")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Grade: B</pre>
+                    </div>
+
+                    <p>
+                        Python checks the conditions from top to bottom.
+                        The first condition is false because 85 is below 90.
+                        The second condition is true because 85 is at least 75.
+                        Python prints Grade B and skips the remaining conditions.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>IMPORTANT</span>
+                        <p>
+                            The order of conditions matters.
+                            Put higher grade thresholds first so the program
+                            checks the correct range.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Change the marks to 95, 65, and 30.
+                            Run the program with each value and observe
+                            how the assigned grade changes.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">05 / LOGICAL OPERATORS</span>
+                    <h2>Combine multiple conditions.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Sometimes, checking just one condition isn't enough.
+                        We may need to check two or more conditions together.
+                        Python provides three logical operators for this.
+                    </p>
+
+                    <h3>1. AND</h3>
+
+                    <p>
+                        The <code>and</code> operator returns True only when
+                        both conditions are true.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_marks = 85
+
+if student_marks >= 35 and student_marks <= 100:
+    print("Valid passing marks")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Valid passing marks</pre>
+                    </div>
+
+                    <h3>2. OR</h3>
+
+                    <p>
+                        The <code>or</code> operator returns True when
+                        at least one of the conditions is true.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_marks = 95
+
+if student_marks < 35 or student_marks > 90:
+    print("Special result category")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Special result category</pre>
+                    </div>
+
+                    <h3>3. NOT</h3>
+
+                    <p>
+                        The <code>not</code> operator reverses a Boolean value.
+                        True becomes False, and False becomes True.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>assignment_submitted = False
+
+if not assignment_submitted:
+    print("Assignment is pending")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Assignment is pending</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            <code>and</code> means both conditions must be true.
+                            <code>or</code> means at least one must be true.
+                            <code>not</code> reverses the result.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create two Boolean variables representing whether
+                            a student has submitted their assignment and paid
+                            their fees. Use <code>and</code> to check whether
+                            both are complete.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">06 / PROJECT CHECKPOINT</span>
+                    <h2>Build a student result system.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Our program can already calculate total marks and averages.
+                        Now let's use conditions to decide whether a student has passed
+                        and assign a grade.
+                    </p>
+
+                    <p>
+                        We'll use three subjects, calculate the average,
+                        and check the result.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">STUDENT MANAGEMENT SYSTEM</span>
+                        <pre><code>student_name = "Alex"
+
+maths = 85
+science = 90
+english = 80
+
+total_marks = maths + science + english
+average_marks = total_marks / 3
+
+print("Student:", student_name)
+print("Total Marks:", total_marks)
+print("Average Marks:", average_marks)
+
+if average_marks >= 90:
+    print("Grade: A")
+elif average_marks >= 75:
+    print("Grade: B")
+elif average_marks >= 50:
+    print("Grade: C")
+elif average_marks >= 35:
+    print("Grade: D")
+else:
+    print("Result: Failed")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Student: Alex
+Total Marks: 255
+Average Marks: 85.0
+Grade: B</pre>
+                    </div>
+
+                    <p>
+                        First, Python calculates the total and average.
+                        Then it checks the conditions from top to bottom
+                        and displays the first matching grade.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>WHAT YOU BUILT</span>
+                        <p>
+                            Your Student Management System can now calculate
+                            student results and assign grades automatically.
+                            You've added decision-making to your program!
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Change the marks and test different results.
+                            Try creating your own grading ranges.
+                            What happens when a student scores exactly 75?
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">07 / LESSON RECAP</span>
+                    <h2>Your program can now make decisions.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        You've learned how to control the flow of a Python program
+                        using conditions.
+                    </p>
+
+                    <ul>
+                        <li><code>if</code> — runs code when a condition is true.</li>
+                        <li><code>else</code> — handles the alternative case.</li>
+                        <li><code>elif</code> — checks additional conditions.</li>
+                        <li><code>and</code> — requires both conditions to be true.</li>
+                        <li><code>or</code> — requires at least one condition to be true.</li>
+                        <li><code>not</code> — reverses a Boolean value.</li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>PROJECT PROGRESS</span>
+                        <p>
+                            Your Student Management System can now calculate marks,
+                            check results, and assign grades.
+                            You're building a program that makes decisions!
+                        </p>
+                    </div>
+
+                    <p>
+                        In the next stage, we'll learn how to store multiple
+                        student records using lists and dictionaries.
+                    </p>
+
+                </div>
+
+                <div class="lesson-navigation">
+                    <a href="collections.html" class="button button-primary">
+                        Next: Lists & Dictionaries →
+                    </a>
+                </div>
+
+            </section>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+                <p>Learn by building. Grow by understanding.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../pages/learn.html">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </div>
+
+            <p class="footer-credit">Built with curiosity and code.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

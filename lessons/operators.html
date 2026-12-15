@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn Python operators and calculate student marks with CodeCraft.">
+
+    <title>Python Operators — CodeCraft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="site-header">
+
+            <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="../pages/learn.html" aria-current="true">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </nav>
+
+            <a href="../pages/learn.html" class="header-cta">Learning Path</a>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="lesson-page">
+            <div class="lesson-header">
+
+                <a href="../pages/learn.html" class="back-link">
+                    ← Back to learning path
+                </a>
+
+                <p class="section-label">STAGE 03 — PYTHON OPERATORS</p>
+
+                <h1>Calculate Student Marks.</h1>
+
+                <p class="lesson-description">
+                    Learn how Python performs calculations and comparisons
+                    as we build the result system for our Student Management System.
+                </p>
+
+            </div>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">01 / UNDERSTANDING OPERATORS</span>
+                    <h2>What are operators?</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Operators are symbols that tell Python to perform
+                        operations on values and variables.
+                    </p>
+
+                    <p>
+                        We can use them to add marks, calculate averages,
+                        compare numbers, and make decisions in our programs.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>THINK ABOUT IT</span>
+                        <p>
+                            Imagine a student scores 85 marks in one subject
+                            and 90 in another. How would our Student Management
+                            System calculate their total?
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">02 / ARITHMETIC OPERATORS</span>
+                    <h2>Make calculations with Python.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Arithmetic operators allow Python to perform mathematical
+                        calculations. Let's explore the operators we'll use most often.
+                    </p>
+
+                    <h3>Basic arithmetic operators</h3>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>first_marks = 85
+second_marks = 90
+
+print(first_marks + second_marks)
+print(first_marks - second_marks)
+print(first_marks * second_marks)
+print(first_marks / second_marks)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>175
+-5
+7650
+0.9444444444444444</pre>
+                    </div>
+
+                    <p>Here are the four operators we just used:</p>
+
+                    <ul class="lesson-recap-list">
+                        <li><code>+</code> Addition — adds two values.</li>
+                        <li><code>-</code> Subtraction — finds the difference.</li>
+                        <li><code>*</code> Multiplication — multiplies values.</li>
+                        <li><code>/</code> Division — divides one value by another.</li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create two variables containing different marks.
+                            Try all four arithmetic operators and observe the results.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">03 / MODULUS & FLOOR DIVISION</span>
+                    <h2>Two more ways to divide.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <h3>1. Modulus (%)</h3>
+
+                    <p>
+                        The modulus operator gives us the remainder after
+                        dividing one number by another.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>total_marks = 87
+number = 10
+
+print(total_marks % number)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>7</pre>
+                    </div>
+
+                    <p>
+                        When 87 is divided by 10, the remainder is 7.
+                        That's what the modulus operator returns.
+                    </p>
+
+                    <h3>2. Floor Division (//)</h3>
+
+                    <p>
+                        Floor division divides two numbers and rounds the result
+                        down to the nearest whole number.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>total_marks = 87
+number = 10
+
+print(total_marks // number)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>8</pre>
+                    </div>
+
+                    <p>
+                        The exact result is 8.7, but floor division gives us 8.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>REMEMBER</span>
+                        <p>
+                            <code>%</code> gives the remainder, while
+                            <code>//</code> gives the rounded-down quotient.
+                            They are not the same as ordinary division.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Try <code>25 % 4</code> and <code>25 // 4</code>.
+                            Predict the results before running the code.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">04 / COMPARISON OPERATORS</span>
+                    <h2>Compare values with Python.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Comparison operators compare two values.
+                        Python checks whether the comparison is true or false
+                        and returns a Boolean value.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_marks = 85
+
+print(student_marks > 80)
+print(student_marks < 80)
+print(student_marks == 85)
+print(student_marks != 90)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>True
+False
+True
+True</pre>
+                    </div>
+
+                    <p>Let's understand each comparison operator:</p>
+
+                    <ul class="lesson-recap-list">
+                        <li><code>==</code> Equal to — checks whether two values are equal.</li>
+                        <li><code>!=</code> Not equal to — checks whether values are different.</li>
+                        <li><code>&gt;</code> Greater than — checks whether the left value is larger.</li>
+                        <li><code>&lt;</code> Less than — checks whether the left value is smaller.</li>
+                        <li><code>&gt;=</code> Greater than or equal to.</li>
+                        <li><code>&lt;=</code> Less than or equal to.</li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>IMPORTANT</span>
+                        <p>
+                            Don't confuse <code>=</code> with <code>==</code>.
+                            A single <code>=</code> assigns a value to a variable.
+                            Double <code>==</code> compares two values.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Create a variable called <code>student_marks</code>.
+                            Compare it with 50, 75, and 90 using different
+                            comparison operators. Observe the True and False results.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">05 / ASSIGNMENT OPERATORS</span>
+                    <h2>Update values more easily.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        We already know that <code>=</code> assigns a value
+                        to a variable. Python also provides shorthand assignment
+                        operators that let us update existing values.
+                    </p>
+
+                    <h3>Adding to an existing value</h3>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student_marks = 70
+
+student_marks += 10
+
+print(student_marks)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>80</pre>
+                    </div>
+
+                    <p>
+                        The <code>+=</code> operator adds 10 to the existing
+                        value and stores the updated result back in the variable.
+                    </p>
+
+                    <h3>Other assignment operators</h3>
+
+                    <ul class="lesson-recap-list">
+                        <li><code>+=</code> Add and assign.</li>
+                        <li><code>-=</code> Subtract and assign.</li>
+                        <li><code>*=</code> Multiply and assign.</li>
+                        <li><code>/=</code> Divide and assign.</li>
+                        <li><code>//=</code> Floor divide and assign.</li>
+                        <li><code>%=</code> Find the remainder and assign.</li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Start with <code>student_marks = 50</code>.
+                            Use <code>+=</code> to add 15 marks, then
+                            <code>-=</code> to subtract 5 marks.
+                            Print the final value.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">06 / PROJECT CHECKPOINT</span>
+                    <h2>Calculate student results.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Our Student Management System already stores student information.
+                        Now let's teach it to calculate total marks and averages.
+                    </p>
+
+                    <p>
+                        Imagine a student has completed three subjects.
+                        We can use arithmetic operators to calculate their results.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">STUDENT MANAGEMENT SYSTEM</span>
+                        <pre><code>student_name = "Alex"
+
+maths = 85
+science = 90
+english = 80
+
+total_marks = maths + science + english
+average_marks = total_marks / 3
+
+print("Student:", student_name)
+print("Total Marks:", total_marks)
+print("Average Marks:", average_marks)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Student: Alex
+Total Marks: 255
+Average Marks: 85.0</pre>
+                    </div>
+
+                    <p>
+                        Here, Python adds the three subject marks to calculate
+                        the total. Then it divides the total by 3 to calculate
+                        the average.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>WHAT YOU BUILT</span>
+                        <p>
+                            Your program can now store subject marks,
+                            calculate a student's total, and find their average.
+                            Our Student Management System is becoming more useful!
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>
+                            Change the subject marks and calculate the results
+                            for another student. Try using four subjects instead
+                            of three, and update the average calculation.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content lesson-complete">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">07 / LESSON RECAP</span>
+                    <h2>You can now calculate results.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Let's review what you've learned in this lesson:
+                    </p>
+
+                    <ul class="lesson-recap-list">
+                        <li><code>+</code>, <code>-</code>, <code>*</code>, and <code>/</code> perform basic
+                            calculations.</li>
+                        <li><code>%</code> finds the remainder.</li>
+                        <li><code>//</code> performs floor division.</li>
+                        <li>Comparison operators return <code>True</code> or <code>False</code>.</li>
+                        <li>Assignment operators update existing variables.</li>
+                        <li>Arithmetic operators can calculate totals and averages.</li>
+                    </ul>
+
+                    <p>
+                        Your Student Management System can now calculate
+                        a student's total marks and average.
+                    </p>
+
+                    <p>
+                        Next, we'll use conditions to make decisions based
+                        on those results.
+                    </p>
+
+                    <a href="conditions.html" class="primary-button">
+                        Next: Python Conditions →
+                    </a>
+
+                </div>
+
+            </section>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+                <p>Learn by building. Grow by understanding.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../pages/learn.html">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </div>
+
+            <p class="footer-credit">Built with curiosity and code.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

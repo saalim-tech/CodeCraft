@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Loops — CodeCraft</title>
+
+    <meta name="description"
+        content="Learn Python for and while loops and build repetitive tasks in your Student Management System with CodeCraft.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="site-header">
+
+            <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="../pages/learn.html" aria-current="true">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </nav>
+
+            <a href="../pages/learn.html" class="header-cta">Learning Path</a>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="lesson-page">
+            <div class="lesson-header">
+                <span class="lesson-eyebrow">STAGE 06 — PYTHON LOOPS</span>
+
+                <h1>Make Your Program Work Smarter.</h1>
+
+                <p>
+                    Learn how to repeat tasks automatically using Python loops
+                    as we build an interactive Student Management System.
+                </p>
+            </div>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">01 / UNDERSTANDING LOOPS</span>
+                    <h2>Stop repeating the same code.</h2>
+                </div>
+
+                <div class="lesson-text">
+
+                    <p>
+                        Imagine displaying the names of 100 students.
+                        Writing a separate print statement for every student
+                        would take a lot of time.
+                    </p>
+
+                    <p>
+                        What if Python could repeat the same instructions
+                        automatically?
+                    </p>
+
+                    <p>
+                        This is exactly what <strong>loops</strong> do.
+                        A loop allows us to execute a block of code multiple
+                        times without writing the same instructions again.
+                    </p>
+
+                    <p>
+                        Python provides two main types of loops:
+                    </p>
+
+                    <ul>
+                        <li><strong>for loop:</strong> Repeats code for each item in a sequence.</li>
+                        <li><strong>while loop:</strong> Repeats code while a condition remains true.</li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>WHY DO WE NEED LOOPS?</span>
+                        <p>
+                            Our Student Management System needs to display
+                            student records, process information, and repeat
+                            menu options. Loops help us perform these tasks
+                            efficiently.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">03 / THE RANGE() FUNCTION</span>
+                    <h2>Control how many times a loop runs.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        Sometimes we want a loop to repeat a specific number of times,
+                        instead of going through a list. Python's <code>range()</code>
+                        function makes this possible.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>for number in range(1, 6):
+    print(number)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>1
+2
+3
+4
+5</pre>
+                    </div>
+
+                    <p>
+                        <code>range(1, 6)</code> starts at 1 and stops before 6.
+                        That is why the output ends at 5.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>Change the range so the loop prints numbers from 1 to 10.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">04 / THE WHILE LOOP</span>
+                    <h2>Repeat while a condition is true.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        A <code>while</code> loop keeps running as long as its condition
+                        remains <code>True</code>. It is useful when we don't know
+                        exactly how many repetitions are needed.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>count = 1
+
+while count <= 3:
+    print(count)
+    count += 1</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>1
+2
+3</pre>
+                    </div>
+
+                    <p>
+                        Python checks whether <code>count <= 3</code> is true.
+                        After printing each number, <code>count += 1</code>
+                        increases its value. When it reaches 4, the loop stops.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>IMPORTANT</span>
+                        <p>
+                            Always make sure a while loop can eventually stop.
+                            Otherwise, it may run forever.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>Change the loop so it prints numbers from 1 to 5.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">05 / BREAK & CONTINUE</span>
+                    <h2>Control the flow of a loop.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        Python gives us two useful keywords to control loops.
+                        <code>break</code> stops a loop immediately, while
+                        <code>continue</code> skips the current repetition and moves
+                        to the next one.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">BREAK</span>
+                        <pre><code>for number in range(1, 6):
+    if number == 4:
+        break
+    print(number)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>1
+2
+3</pre>
+                    </div>
+
+                    <p>
+                        When the number reaches 4, <code>break</code> stops the loop.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">CONTINUE</span>
+                        <pre><code>for number in range(1, 6):
+    if number == 3:
+        continue
+    print(number)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>1
+2
+4
+5</pre>
+                    </div>
+
+                    <p>
+                        When the number is 3, <code>continue</code> skips that repetition
+                        but allows the loop to keep running.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>Use <code>continue</code> to skip the number 2 while printing numbers from 1 to 5.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">06 / LOOPING THROUGH DICTIONARIES</span>
+                    <h2>Read student records automatically.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        We can use loops to access information stored inside dictionaries.
+                        The <code>.items()</code> method lets us access both keys and
+                        values together.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>student = {
+    "name": "Alex",
+    "age": 17,
+    "marks": 85
+}
+
+for key, value in student.items():
+    print(key, ":", value)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>name : Alex
+age : 17
+marks : 85</pre>
+                    </div>
+
+                    <p>
+                        In each repetition, <code>key</code> stores the dictionary key
+                        and <code>value</code> stores its corresponding value.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>Add a <code>"grade"</code> key to the dictionary and run the loop again.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">07 / NESTED LOOPS</span>
+                    <h2>Run a loop inside another loop.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        A nested loop is simply a loop placed inside another loop.
+                        The inner loop completes all its repetitions for every
+                        repetition of the outer loop.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>subjects = ["Maths", "Science"]
+students = ["Alex", "Sam"]
+
+for student in students:
+    for subject in subjects:
+        print(student, "-", subject)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Alex - Maths
+Alex - Science
+Sam - Maths
+Sam - Science</pre>
+                    </div>
+
+                    <p>
+                        The outer loop selects a student. The inner loop then goes
+                        through every subject for that student.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>Add one more subject to the list and observe how the output changes.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">08 / PROJECT CHECKPOINT</span>
+                    <h2>Build a student menu system.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>
+                        Our Student Management System needs a menu that keeps appearing
+                        until the user chooses to exit. A <code>while</code> loop can
+                        handle this.
+                    </p>
+
+                    <div class="lesson-code">
+                        <span class="code-label">PYTHON</span>
+                        <pre><code>while True:
+    print("\nSTUDENT MANAGEMENT SYSTEM")
+    print("1. View Students")
+    print("2. Add Student")
+    print("3. Exit")
+
+    choice = input("Choose an option: ")
+
+    if choice == "1":
+        print("Displaying students...")
+
+    elif choice == "2":
+        print("Adding a student...")
+
+    elif choice == "3":
+        print("Goodbye!")
+        break
+
+    else:
+        print("Invalid choice. Try again.")</code></pre>
+                    </div>
+
+                    <p>
+                        <code>while True</code> keeps the menu running.
+                        The <code>if</code> and <code>elif</code> statements handle
+                        the user's choice, and <code>break</code> exits the loop
+                        when the user selects option 3.
+                    </p>
+
+                    <div class="lesson-note">
+                        <span>YOUR TURN</span>
+                        <p>Add a fourth menu option called "View Total Students".</p>
+                    </div>
+                </div>
+            </section>
+            <section class="lesson-content">
+
+                <div class="lesson-section-heading">
+                    <span class="lesson-number">09 / LESSON RECAP</span>
+                    <h2>You can now automate repetition.</h2>
+                </div>
+
+                <div class="lesson-text">
+                    <p>In this stage, you learned how to:</p>
+
+                    <ul>
+                        <li>Understand why loops are useful.</li>
+                        <li>Use <code>for</code> loops to repeat instructions.</li>
+                        <li>Control repetitions with <code>range()</code>.</li>
+                        <li>Use <code>while</code> loops to repeat while a condition is true.</li>
+                        <li>Control loops with <code>break</code> and <code>continue</code>.</li>
+                        <li>Loop through dictionaries using <code>.items()</code>.</li>
+                        <li>Use nested loops for repeated tasks.</li>
+                        <li>Build a menu that keeps running until the user exits.</li>
+                    </ul>
+
+                    <div class="lesson-note">
+                        <span>PROJECT PROGRESS</span>
+                        <p>
+                            Your Student Management System can now display a menu
+                            and respond to different user choices. In the next stage,
+                            you'll learn how to organize repeated code into reusable
+                            functions.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="lesson-navigation">
+                <a href="functions.html" class="button button-primary">
+                    Next: Python Functions →
+                </a>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+                <p>Learn by building. Grow by understanding.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../pages/learn.html">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </div>
+
+            <p class="footer-credit">Built with curiosity and code.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
