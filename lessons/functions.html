@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Functions — CodeCraft</title>
+
+    <meta name="description"
+        content="Learn Python functions and organize your Student Management System with reusable code.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="site-header">
+
+            <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="../pages/learn.html" aria-current="page">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </nav>
+
+            <a href="../pages/learn.html" class="header-cta">Learning Path</a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="lesson-page">
+
+            <div class="lesson-header">
+                <span class="lesson-eyebrow">STAGE 07 — PYTHON FUNCTIONS</span>
+                <h1>Write Once. Reuse Anywhere.</h1>
+                <p class="lesson-description">
+                    Learn how to organize your Python code into reusable
+                    functions and make your Student Management System easier
+                    to build and maintain.
+                </p>
+            </div>
+            <div class="lesson-content">
+
+                <section class="lesson-section">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">01 / UNDERSTANDING FUNCTIONS</span>
+                        <h2>Give your code a reusable job.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Imagine writing the same code again and again whenever
+                            you want to display a student's details. That would
+                            quickly become difficult to manage.
+                        </p>
+
+                        <p>
+                            A <strong>function</strong> is a reusable block of code
+                            designed to perform a particular task. Write it once,
+                            then call it whenever you need it.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>def greet():
+    print("Welcome to CodeCraft!")
+
+greet()
+greet()</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Welcome to CodeCraft!
+Welcome to CodeCraft!</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Remember:</strong> Defining a function creates it.
+                        Calling the function makes its code run.
+                    </div>
+
+                </section>
+                <section class="lesson-section">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">02 / PARAMETERS & ARGUMENTS</span>
+                        <h2>Give your functions information.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Functions become more useful when we can give them
+                            information to work with.
+                        </p>
+
+                        <p>
+                            A <strong>parameter</strong> is the variable written
+                            inside the function definition. An
+                            <strong>argument</strong> is the actual value passed
+                            when calling the function.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>def greet_student(name):
+    print("Welcome,", name)
+
+greet_student("Aarav")
+greet_student("Riya")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Welcome, Aarav
+Welcome, Riya</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Remember:</strong> The parameter is `name`.
+                        The arguments are `"Aarav"` and `"Riya"`.
+                    </div>
+
+                </section>
+                <section class="lesson-section">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">03 / RETURN VALUES</span>
+                        <h2>Get something back from a function.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Sometimes a function needs to calculate something and
+                            give the result back to the rest of the program.
+                        </p>
+
+                        <p>
+                            Python uses the <strong>return</strong> keyword to send
+                            a value back. We can store that value in a variable
+                            and use it later.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>def calculate_total(marks):
+    total = sum(marks)
+    return total
+
+student_marks = [85, 90, 78]
+
+result = calculate_total(student_marks)
+
+print("Total marks:", result)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Total marks: 253</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Remember:</strong> `return` sends a result back.
+                        `print()` only displays information on the screen.
+                    </div>
+
+                </section>
+                <section class="lesson-section">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">04 / DEFAULT PARAMETERS</span>
+                        <h2>Give your functions a fallback value.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            What happens when someone calls a function without
+                            providing every argument?
+                        </p>
+
+                        <p>
+                            Python allows us to set <strong>default parameters</strong>.
+                            If an argument is not provided, the function uses
+                            its default value.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>def greet_student(name, course="Python"):
+    print(name, "is learning", course)
+
+greet_student("Aarav")
+greet_student("Riya", "Web Development")</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Aarav is learning Python
+Riya is learning Web Development</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Remember:</strong> Default values are used only
+                        when the caller does not provide an argument for that parameter.
+                    </div>
+
+                </section>
+                <section class="lesson-section">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">05 / ORGANIZING YOUR CODE</span>
+                        <h2>Break big tasks into smaller functions.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            As our Student Management System grows, putting all
+                            the code in one place becomes difficult to manage.
+                        </p>
+
+                        <p>
+                            We can divide the program into smaller functions.
+                            Each function handles one specific responsibility,
+                            making our code easier to read and reuse.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>def show_title():
+    print("STUDENT MANAGEMENT SYSTEM")
+
+def show_menu():
+    print("1. Add Student")
+    print("2. View Students")
+    print("3. Exit")
+
+show_title()
+show_menu()</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>STUDENT MANAGEMENT SYSTEM
+1. Add Student
+2. View Students
+3. Exit</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Remember:</strong> Give each function one clear
+                        responsibility. This makes larger programs easier to maintain.
+                    </div>
+
+                </section>
+                <section class="lesson-section">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">06 / FUNCTIONS WORKING TOGETHER</span>
+                        <h2>Build a complete task using smaller parts.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Functions can call other functions. This allows us
+                            to combine smaller tasks into a complete operation.
+                        </p>
+
+                        <p>
+                            Let's create a function that displays a student's
+                            information using another function.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>def get_grade(marks):
+    if marks >= 90:
+        return "A"
+    elif marks >= 75:
+        return "B"
+    else:
+        return "C"
+
+def show_student(name, marks):
+    grade = get_grade(marks)
+
+    print("Student:", name)
+    print("Marks:", marks)
+    print("Grade:", grade)
+
+show_student("Aarav", 85)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Student: Aarav
+Marks: 85
+Grade: B</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Remember:</strong> A function can use the returned
+                        result of another function. This helps us build programs
+                        from smaller, reusable pieces.
+                    </div>
+
+                </section>
+                <section class="lesson-section">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">07 / PROJECT CHECKPOINT</span>
+                        <h2>Bring your functions together.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            We've learned how to define functions, pass information,
+                            return results and organize our code.
+                        </p>
+
+                        <p>
+                            Now let's combine these concepts into a small
+                            Student Management System.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>students = []
+
+def add_student(name, marks):
+    student = {
+        "name": name,
+        "marks": marks
+    }
+
+    students.append(student)
+
+def show_students():
+    for student in students:
+        print("Name:", student["name"])
+        print("Marks:", student["marks"])
+        print("----------------")
+
+def calculate_average():
+    if len(students) == 0:
+        return 0
+
+    total = 0
+
+    for student in students:
+        total += student["marks"]
+
+    return total / len(students)
+
+add_student("Aarav", 85)
+add_student("Riya", 92)
+
+show_students()
+
+print("Class Average:", calculate_average())</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Name: Aarav
+Marks: 85
+----------------
+Name: Riya
+Marks: 92
+----------------
+Class Average: 88.5</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Project insight:</strong> Each function has a
+                        separate responsibility. We can add more features without
+                        putting the entire program into one large block of code.
+                    </div>
+
+                </section>
+                <section class="lesson-section">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">08 / LESSON RECAP</span>
+                        <h2>You can now build with functions.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Functions help us turn repeated instructions into
+                            reusable pieces of code. They make programs easier
+                            to understand, organize and expand.
+                        </p>
+
+                        <p>Here's what we've learned:</p>
+
+                        <ul>
+                            <li>Define functions using the <code>def</code> keyword.</li>
+                            <li>Call functions to execute their code.</li>
+                            <li>Use parameters and arguments to pass information.</li>
+                            <li>Use <code>return</code> to send values back.</li>
+                            <li>Set default parameter values.</li>
+                            <li>Organize programs using multiple functions.</li>
+                        </ul>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>What's next?</strong> In the final stage, we'll
+                        learn how to save student records in files and access
+                        them again later.
+                    </div>
+
+                </section>
+
+            </div>
+            <div class="lesson-navigation">
+                <a href="file-handling.html" class="primary-button">
+                    Next: Python File Handling →
+                </a>
+            </div>
+            
+        </section>
+
+    </main>
+
+</body>
+
+</html>

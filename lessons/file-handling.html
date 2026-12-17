@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn Python file handling and save student records using files.">
+
+    <title>Python File Handling — CodeCraft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="site-header">
+
+            <a href="../index.html" class="logo">CodeCraft<span>.</span></a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="../pages/learn.html" aria-current="page">Learn</a>
+                <a href="../pages/practice.html">Practice</a>
+                <a href="../pages/projects.html">Projects</a>
+                <a href="../pages/about.html">About</a>
+            </nav>
+
+            <a href="../pages/learn.html" class="header-cta">Learning Path</a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="lesson-page">
+
+            <div class="lesson-header">
+                <span class="lesson-eyebrow">STAGE 08 — PYTHON FILE HANDLING</span>
+
+                <h1>Make Your Data Last.</h1>
+
+                <p>
+                    Learn how to create, read and update files in Python
+                    so your Student Management System can save records
+                    even after the program closes.
+                </p>
+            </div>
+            <div>
+
+                <section class="lesson-content">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">01 / WHY FILE HANDLING?</span>
+                        <h2>Don't let your data disappear.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            So far, our Student Management System stores student
+                            records in Python variables and lists.
+                        </p>
+
+                        <p>
+                            But there's one problem. When the program closes,
+                            that data disappears. We need a way to save it
+                            permanently.
+                        </p>
+
+                        <p>
+                            <strong>File handling</strong> allows Python to create,
+                            read and update files so information can be used again
+                            later.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Think about it:</strong> If you add ten student
+                        records today, you should still be able to access them
+                        when you open the program tomorrow.
+                    </div>
+
+                </section>
+                <section class="lesson-content">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">02 / OPENING A FILE</span>
+                        <h2>Give Python a file to work with.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Python uses the built-in <code>open()</code> function
+                            to work with files.
+                        </p>
+
+                        <p>
+                            We provide the filename and a mode that tells Python
+                            what we want to do with the file.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>file = open("students.txt", "w")
+
+file.write("Aarav, 85")
+
+file.close()</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">RESULT</span>
+                        <pre>students.txt created
+Aarav, 85 saved successfully</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Remember:</strong>
+                        <code>"w"</code> means write mode. It creates a file
+                        if it doesn't exist, but overwrites its contents
+                        if it already exists.
+                    </div>
+
+                </section>
+                <section class="lesson-content">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">03 / READING A FILE</span>
+                        <h2>Bring saved information back.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Saving information is useful, but we also need to
+                            access it later.
+                        </p>
+
+                        <p>
+                            Python uses <code>"r"</code> mode to open a file
+                            for reading. We can use the <code>read()</code>
+                            method to retrieve its contents.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>file = open("students.txt", "r")
+
+content = file.read()
+
+print(content)
+
+file.close()</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Aarav, 85</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Remember:</strong> Reading a file does not
+                        change its contents. It simply retrieves the saved data.
+                    </div>
+
+                </section>
+                <section class="lesson-content">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">04 / APPENDING TO A FILE</span>
+                        <h2>Add new records without losing old ones.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Imagine adding another student to our system.
+                            We don't want to erase the records already saved.
+                        </p>
+
+                        <p>
+                            Python provides <code>"a"</code> mode, which stands
+                            for append. It adds new information to the end
+                            of an existing file.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>file = open("students.txt", "a")
+
+file.write("\nRiya, 92")
+
+file.close()</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">FILE CONTENTS</span>
+                        <pre>Aarav, 85
+Riya, 92</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Remember:</strong> Append mode preserves the
+                        existing contents and adds new information at the end.
+                    </div>
+
+                </section>
+                <section class="lesson-content">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">05 / AUTOMATICALLY CLOSING FILES</span>
+                        <h2>Let Python handle the closing.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Until now, we used <code>file.close()</code>
+                            manually after working with a file.
+                        </p>
+
+                        <p>
+                            Python offers a cleaner approach using
+                            <code>with open()</code>. It automatically closes
+                            the file when the indented block finishes.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>with open("students.txt", "r") as file:
+    content = file.read()
+    print(content)</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Aarav, 85
+Riya, 92</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>Good practice:</strong> Prefer
+                        <code>with open()</code> when working with files.
+                        Python takes care of closing them automatically.
+                    </div>
+
+                </section>
+                <section class="lesson-content">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">06 / READING FILES LINE BY LINE</span>
+                        <h2>Work with one record at a time.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Sometimes we don't need the entire file at once.
+                            We may want to process each student's record separately.
+                        </p>
+
+                        <p>
+                            Python allows us to loop through a file line by line.
+                            Each line can then be displayed or processed individually.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>with open("students.txt", "r") as file:
+    for line in file:
+        print(line.strip())</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Aarav, 85
+Riya, 92</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>What does strip() do?</strong>
+                        It removes extra whitespace, including the newline
+                        at the end of each line.
+                    </div>
+
+                </section>
+                <section class="lesson-content">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">07 / PROJECT CHECKPOINT</span>
+                        <h2>Make your student records permanent.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            Throughout this journey, we've been building a
+                            Student Management System.
+                        </p>
+
+                        <p>
+                            Now let's combine functions and file handling to
+                            save student records and read them whenever we need.
+                        </p>
+                    </div>
+
+                    <div class="lesson-code">
+                        <pre><code>def add_student(name, marks):
+    with open("students.txt", "a") as file:
+        file.write(f"{name}, {marks}\n")
+
+
+def show_students():
+    with open("students.txt", "r") as file:
+        for line in file:
+            print(line.strip())
+
+
+add_student("Aarav", 85)
+add_student("Riya", 92)
+
+print("Student Records:")
+show_students()</code></pre>
+                    </div>
+
+                    <div class="lesson-output">
+                        <span class="code-label">OUTPUT</span>
+                        <pre>Student Records:
+Aarav, 85
+Riya, 92</pre>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>What did we combine?</strong>
+                        Functions organize our code, while file handling
+                        keeps student records available after the program ends.
+                    </div>
+
+                </section>
+                <section class="lesson-content">
+
+                    <div class="lesson-section-heading">
+                        <span class="lesson-number">08 / LESSON RECAP</span>
+                        <h2>Your data can now live beyond your program.</h2>
+                    </div>
+
+                    <div class="lesson-text">
+                        <p>
+                            You've reached the final stage of the CodeCraft
+                            learning path. You now know how Python can store
+                            information and retrieve it whenever needed.
+                        </p>
+
+                        <p>Here's what you've learned:</p>
+
+                        <ul>
+                            <li>Opening files using <code>open()</code>.</li>
+                            <li>Writing information using <code>"w"</code> mode.</li>
+                            <li>Reading saved information using <code>"r"</code> mode.</li>
+                            <li>Adding records using <code>"a"</code> mode.</li>
+                            <li>Automatically closing files using <code>with open()</code>.</li>
+                            <li>Reading records one line at a time.</li>
+                        </ul>
+
+                        <p>
+                            Eight stages. One learning journey.
+                            You've built the foundations needed to create
+                            your own Python projects.
+                        </p>
+                    </div>
+
+                    <div class="lesson-note">
+                        <strong>What's next?</strong>
+                        Head to the Projects page and use what you've learned
+                        to build something of your own.
+                    </div>
+
+                </section>
+                <div class="lesson-navigation">
+                    <a href="../pages/projects.html" class="primary-button">
+                        Explore Python Projects →
+                    </a>
+                </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
