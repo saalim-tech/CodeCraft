@@ -311,3 +311,144 @@
         padding-right: 8px;
     }
 }
+
+/* ==============================
+   PYTHON PLAYGROUND RESPONSIVE
+================================= */
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .playground-section {
+        padding: 80px 5%;
+    }
+
+    .playground {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #python-code,
+    #python-output {
+        min-height: 220px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .playground-section {
+        padding: 65px 5%;
+    }
+
+    .playground-section .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .playground-section .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .playground {
+        gap: 16px;
+    }
+
+    .editor-header,
+    .output-header {
+        padding: 14px 16px;
+    }
+
+    #python-code {
+        min-height: 200px;
+        padding: 18px 16px;
+        font-size: 13px;
+    }
+
+    .editor-actions {
+        padding: 14px 16px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .editor-actions button {
+        font-size: 13px;
+    }
+
+    #python-output {
+        min-height: 160px;
+        padding: 18px 16px;
+        font-size: 13px;
+    }
+
+}
+
+/* ==============================
+   PRACTICE CHALLENGES RESPONSIVE
+================================= */
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .challenge-section {
+        padding: 80px 5%;
+    }
+
+    .challenge-item {
+        gap: 18px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .challenge-section {
+        padding: 65px 5%;
+    }
+
+    .challenge-section .section-heading {
+        margin-bottom: 28px;
+    }
+
+    .challenge-section .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .challenge-item {
+        grid-template-columns: 32px 1fr;
+        gap: 12px;
+        padding: 22px 4px;
+    }
+
+    .challenge-number {
+        align-self: start;
+        padding-top: 3px;
+        font-size: 13px;
+    }
+
+    .challenge-info h3 {
+        font-size: 16px;
+    }
+
+    .challenge-info p {
+        font-size: 13px;
+    }
+
+    .challenge-button {
+        grid-column: 2;
+        justify-self: start;
+        margin-top: 5px;
+        padding: 9px 14px;
+        font-size: 12px;
+    }
+
+    .challenge-item:hover {
+        padding-inline: 10px;
+    }
+
+}
