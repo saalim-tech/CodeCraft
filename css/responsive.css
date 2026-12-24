@@ -452,3 +452,49 @@
     }
 
 }
+
+/* ==============================
+   CHALLENGE WORKSPACE
+================================= */
+
+@media (max-width: 600px) {
+
+    .challenge-workspace {
+        padding: 35px 5% 65px;
+    }
+
+    .challenge-page-header {
+        margin-bottom: 30px;
+    }
+
+    .challenge-page-header .back-link {
+        margin-bottom: 28px;
+    }
+
+    .challenge-page-header h1 {
+        font-size: 34px;
+        letter-spacing: -1px;
+    }
+
+    .challenge-page-header > p {
+        font-size: 14px;
+    }
+
+    .challenge-instructions {
+        margin-bottom: 38px;
+        padding: 22px 19px;
+    }
+
+    .challenge-instructions h2 {
+        font-size: 19px;
+    }
+
+    .challenge-instructions li {
+        font-size: 13px;
+    }
+
+    .challenge-editor h2 {
+        font-size: 21px;
+    }
+
+}

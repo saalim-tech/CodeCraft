@@ -5,7 +5,7 @@ const resetButton = document.getElementById("reset-code");
 const outputPanel = document.getElementById("python-output");
 const executionStatus = document.getElementById("execution-status");
 
-const starterCode = codeEditor.value;
+let starterCode = codeEditor.value;
 
 let pyodide = null;
 
@@ -104,7 +104,6 @@ function resetEditor() {
     outputPanel.textContent = "Your output will appear here...";
     executionStatus.textContent = "Ready";
 }
-
 
 // BUTTON EVENTS
 
