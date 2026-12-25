@@ -1,4 +1,5 @@
-
+const checkSolutionButton = document.getElementById("check-solution");
+const validationFeedback = document.getElementById("validation-feedback");
 const codeEditor = document.getElementById("python-code");
 const runButton = document.getElementById("run-code");
 const resetButton = document.getElementById("reset-code");
@@ -104,11 +105,44 @@ function resetEditor() {
     outputPanel.textContent = "Your output will appear here...";
     executionStatus.textContent = "Ready";
 }
+// CHECK CHALLENGE SOLUTION
 
+function checkSolution() {
+    const code = codeEditor.value;
+
+    if (!challenge || !challenge.validation) {
+        validationFeedback.textContent =
+            "Validation is not available for this challenge yet.";
+        return;
+    }
+
+    const rules = challenge.validation.requiredPatterns;
+
+    const allRequirementsMet = rules.every((pattern) =>
+        pattern.test(code)
+    );
+    if (allRequirementsMet) {
+        validationFeedback.textContent =
+            challenge.validation.successMessage;
+
+        validationFeedback.className =
+            "validation-feedback success";
+
+        markChallengeComplete(stage);
+    }
+    else {
+        validationFeedback.textContent =
+            "Not quite! Review the challenge requirements and try again.";
+
+        validationFeedback.className =
+            "validation-feedback error";
+    }
+}
 // BUTTON EVENTS
 
 runButton.addEventListener("click", runPythonCode);
 resetButton.addEventListener("click", resetEditor);
+checkSolutionButton.addEventListener("click", checkSolution);
 
 
 // START PYTHON

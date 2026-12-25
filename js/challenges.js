@@ -18,9 +18,16 @@ const challenges = {
 
         hint: "Remember how variables store information. You can pass a variable inside print() to display its value.",
 
-        starterCode: `# Write your introduction here`
-    },
+        starterCode: `# Write your introduction here`,
 
+        validation: {
+            requiredPatterns: [
+                /name\s*=/,
+                /print\s*\(/
+            ],
+            successMessage: "Great work! Your introduction is ready."
+        }
+    },
 
     // CHALLENGE 02 — VARIABLES
     variables: {
@@ -40,9 +47,20 @@ const challenges = {
 
         hint: "Give each variable a meaningful name and assign a value using the = operator.",
 
-        starterCode: `# Create your student profile here`
+        starterCode: `# Create your student profile here`,
+
+        validation: {
+            requiredPatterns: [
+                /\bname\s*=/,
+                /\bage\s*=/,
+                /\bclass_name\s*=/,
+                /print\s*\(/
+            ],
+
+            successMessage: "Excellent! Your student profile is complete."
+        }
     },
-        // CHALLENGE 03 — OPERATORS
+    // CHALLENGE 03 — OPERATORS
     operators: {
         number: "03",
         topic: "OPERATORS",
@@ -60,9 +78,23 @@ const challenges = {
 
         hint: "Use + to calculate the total and / to calculate the average. Store each result in a separate variable.",
 
-        starterCode: `# Calculate student marks here`
+        starterCode: `# Calculate student marks here`,
+
+        validation: {
+            requiredPatterns: [
+                /\bphysics\s*=/,
+                /\bchemistry\s*=/,
+                /\bmaths\s*=/,
+                /\btotal\s*=.*\+/,
+                /\baverage\s*=.*\//,
+                /print\s*\(/
+            ],
+
+            successMessage: "Excellent! You've calculated the total and average marks."
+        }
     },
-        // CHALLENGE 04 — CONDITIONS
+
+    // CHALLENGE 04 — CONDITIONS
     conditions: {
         number: "04",
         topic: "CONDITIONS",
@@ -80,9 +112,20 @@ const challenges = {
 
         hint: "Use the comparison operator >= to check whether marks are greater than or equal to 33.",
 
-        starterCode: `# Check student results here`
-    },
+        starterCode: `# Check student results here`,
 
+        validation: {
+            requiredPatterns: [
+                /\bmarks\s*=/,
+                /\bif\b/,
+                /\bmarks\s*>=\s*33/,
+                /\belse\s*:/,
+                /print\s*\(/
+            ],
+
+            successMessage: "Great work! Your student result checker is complete."
+        }
+    },
     // CHALLENGE 05 — COLLECTIONS
     collections: {
         number: "05",
@@ -102,9 +145,22 @@ const challenges = {
 
         hint: "Use square brackets [] for a list and curly braces {} for a dictionary. Give dictionary values meaningful keys.",
 
-        starterCode: `# Organize student information here`
+        starterCode: `# Organize student information here`,
+
+        validation: {
+            requiredPatterns: [
+                /\bstudents\s*=\s*\[/,
+                /\bprint\s*\(\s*students\s*\)/,
+                /\bstudent\s*=\s*\{/,
+                /["']name["']\s*:/,
+                /["']marks["']\s*:/
+            ],
+
+            successMessage: "Excellent! You've organized student information using lists and dictionaries."
+        }
     },
-        // CHALLENGE 06 — LOOPS
+
+    // CHALLENGE 06 — LOOPS
     loops: {
         number: "06",
         topic: "LOOPS",
@@ -121,9 +177,18 @@ const challenges = {
 
         hint: "Use for name in students: to access each name in the list one at a time.",
 
-        starterCode: `# Display all students here`
-    },
+        starterCode: `# Display all students here`,
 
+        validation: {
+            requiredPatterns: [
+                /\bstudents\s*=\s*\[/,
+                /\bfor\s+\w+\s+in\s+students\s*:/,
+                /print\s*\(/
+            ],
+
+            successMessage: "Great work! You've successfully used a loop to display students."
+        }
+    },
     // CHALLENGE 07 — FUNCTIONS
     functions: {
         number: "07",
@@ -142,9 +207,21 @@ const challenges = {
 
         hint: "Define your function using def greet_student(name): and call it with a name inside parentheses.",
 
-        starterCode: `# Create your greeting function here`
+        starterCode: `# Create your greeting function here`,
+
+        validation: {
+            requiredPatterns: [
+                /\bdef\s+greet_student\s*\(\s*\w+\s*\)\s*:/,
+                /print\s*\(/,
+                /\bgreet_student\s*\(\s*["'][^"']+["']\s*\)/,
+                /\bgreet_student\s*\(\s*["'][^"']+["']\s*\).*\bgreet_student\s*\(\s*["'][^"']+["']\s*\)/s
+            ],
+
+            successMessage: "Excellent! Your greeting function is working."
+        }
     },
-        // CHALLENGE 08 — FILE HANDLING
+
+    // CHALLENGE 08 — FILE HANDLING
     "file-handling": {
         number: "08",
         topic: "FILE HANDLING",
@@ -163,8 +240,23 @@ const challenges = {
 
         hint: "Use open() with the modes 'w' and 'r'. The with statement automatically closes the file when you're finished.",
 
-        starterCode: `# Save and read a student record here`
-    }
+        starterCode: `# Save and read a student record here`,
+
+        validation: {
+            requiredPatterns: [
+                /\bname\s*=/,
+                /\bmarks\s*=/,
+                /open\s*\(\s*["']student\.txt["']\s*,\s*["']w["']\s*\)/,
+                /\.write\s*\(/,
+                /open\s*\(\s*["']student\.txt["']\s*,\s*["']r["']\s*\)/,
+                /\.read\s*\(/,
+                /print\s*\(/
+            ],
+
+            successMessage: "Amazing! You've successfully saved and read a student record."
+        }
+    },
+
 };
 
 
